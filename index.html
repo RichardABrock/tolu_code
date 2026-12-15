@@ -54,7 +54,27 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+
+div.csl-bib-body { }
+div.csl-entry {
+clear: both;
+margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+margin-left:2em;
+text-indent:-2em;
+}
+div.csl-left-margin {
+min-width:2em;
+float:left;
+}
+div.csl-right-inline {
+margin-left:2em;
+padding-left:1em;
+}
+div.csl-indent {
+margin-left: 2em;
+}</style>
 
 
 <script>const headroomChanged = new CustomEvent("quarto-hrChanged", {
@@ -3940,6 +3960,8 @@ vertical-align: -.125em;
   <li><a href="#plot-the-sem" id="toc-plot-the-sem" class="nav-link" data-scroll-target="#plot-the-sem">Plot the SEM</a></li>
   </ul></li>
   <li><a href="#custom-plot" id="toc-custom-plot" class="nav-link" data-scroll-target="#custom-plot">Custom plot</a></li>
+  <li><a href="#useful-papers" id="toc-useful-papers" class="nav-link" data-scroll-target="#useful-papers">Useful papers</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul>
 </nav>
     </div>
@@ -6065,7 +6087,17 @@ Variances:
 <span id="cb53-6"><a href="#cb53-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">std.lv =</span> <span class="cn">TRUE</span> <span class="co"># optional: fixes latent variances to 1 for scale identification</span></span>
 <span id="cb53-7"><a href="#cb53-7" aria-hidden="true" tabindex="-1"></a>)</span>
 <span id="cb53-8"><a href="#cb53-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb53-9"><a href="#cb53-9" aria-hidden="true" tabindex="-1"></a><span class="co"># summary(fit_sem_mi, standardized = TRUE, fit.measures = TRUE)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb53-9"><a href="#cb53-9" aria-hidden="true" tabindex="-1"></a><span class="co"># TO DO:</span></span>
+<span id="cb53-10"><a href="#cb53-10" aria-hidden="true" tabindex="-1"></a><span class="co"># add a cluster robust version here taking university nesting into account</span></span>
+<span id="cb53-11"><a href="#cb53-11" aria-hidden="true" tabindex="-1"></a><span class="co"># fit_sem_mi &lt;- sem.mi(</span></span>
+<span id="cb53-12"><a href="#cb53-12" aria-hidden="true" tabindex="-1"></a><span class="co">#   model = full_sem,</span></span>
+<span id="cb53-13"><a href="#cb53-13" aria-hidden="true" tabindex="-1"></a><span class="co">#   data = imp_list_fixed,</span></span>
+<span id="cb53-14"><a href="#cb53-14" aria-hidden="true" tabindex="-1"></a><span class="co">#   ordered   = sem_ordered_items,</span></span>
+<span id="cb53-15"><a href="#cb53-15" aria-hidden="true" tabindex="-1"></a><span class="co">#   estimator = &quot;WLSMV&quot;,</span></span>
+<span id="cb53-16"><a href="#cb53-16" aria-hidden="true" tabindex="-1"></a><span class="co">#   group = as.numeric(Q4),</span></span>
+<span id="cb53-17"><a href="#cb53-17" aria-hidden="true" tabindex="-1"></a><span class="co">#   std.lv = TRUE # optional: fixes latent variances to 1 for scale identification</span></span>
+<span id="cb53-18"><a href="#cb53-18" aria-hidden="true" tabindex="-1"></a><span class="co"># )</span></span>
+<span id="cb53-19"><a href="#cb53-19" aria-hidden="true" tabindex="-1"></a><span class="co"># summary(fit_sem_mi, standardized = TRUE, fit.measures = TRUE)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Summary of fit:</p>
 <table class="caption-top table">
@@ -6372,11 +6404,26 @@ Variances:
 </div>
 </div>
 </div>
+</section>
+<section id="useful-papers" class="level2">
+<h2 class="anchored" data-anchor-id="useful-papers">Useful papers</h2>
+<p>On missingness: <strong>Principled missing data methods for researchers</strong> <span class="citation" data-cites="dong2013principled">(<a href="#ref-dong2013principled" role="doc-biblioref">Dong and Peng 2013</a>)</span> <strong>Best practices for addressing missing data through multiple imputation</strong> <span class="citation" data-cites="woods2024best">(<a href="#ref-woods2024best" role="doc-biblioref">Woods et al. 2024</a>)</span></p>
+</section>
+<section id="references" class="level2">
+
+
 
 
 </section>
 
-</main> <!-- /main -->
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-dong2013principled" class="csl-entry" role="listitem">
+Dong, Yiran, and Chao-Ying Joanne Peng. 2013. <span>“Principled Missing Data Methods for Researchers.”</span> <em>Springerplus</em> 2 (1): 222.
+</div>
+<div id="ref-woods2024best" class="csl-entry" role="listitem">
+Woods, Adrienne D, Daria Gerasimova, Ben Van Dusen, Jayson Nissen, Sierra Bainter, Alex Uzdavines, Pamela E Davis-Kean, et al. 2024. <span>“Best Practices for Addressing Missing Data Through Multiple Imputation.”</span> <em>Infant and Child Development</em> 33 (1): e2407.
+</div>
+</div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
