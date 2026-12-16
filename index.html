@@ -6097,7 +6097,383 @@ Variances:
 <span id="cb53-16"><a href="#cb53-16" aria-hidden="true" tabindex="-1"></a><span class="co">#   group = as.numeric(Q4),</span></span>
 <span id="cb53-17"><a href="#cb53-17" aria-hidden="true" tabindex="-1"></a><span class="co">#   std.lv = TRUE # optional: fixes latent variances to 1 for scale identification</span></span>
 <span id="cb53-18"><a href="#cb53-18" aria-hidden="true" tabindex="-1"></a><span class="co"># )</span></span>
-<span id="cb53-19"><a href="#cb53-19" aria-hidden="true" tabindex="-1"></a><span class="co"># summary(fit_sem_mi, standardized = TRUE, fit.measures = TRUE)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb53-19"><a href="#cb53-19" aria-hidden="true" tabindex="-1"></a> <span class="fu">summary</span>(fit_sem_mi, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">fit.measures =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>lavaan.mi object fit to 30 imputed data sets using:
+ - lavaan    (0.7-3)
+ - lavaan.mi (0.1-1)
+See class?lavaan.mi help page for available methods. 
+
+Convergence information:
+The model converged on 30 imputed data sets.
+Standard errors were available for all imputations.
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        94
+
+                                                  Used       Total
+  Number of observations                           220         267
+
+Test statistic(s) pooled using the D2 pooling method.
+  Pooled statistic: &quot;standard&quot;  (pool.robust=FALSE)
+  Method to robustify pooled statistic:  &quot;scaled.shifted&quot;
+
+Model Test User Model:
+
+                                                Standard      Scaled
+  Test statistic                                 324.632     361.275
+  Degrees of freedom                                 126         126
+  P-value                                          0.000       0.000
+  Average scaling correction factor                            1.043
+  Average shift parameter                                     50.120
+    simple second-order correction                                  
+  Pooling method                                      D2            
+    Pooled statistic                          &quot;standard&quot;            
+    &quot;scaled.shifted&quot; correction applied            AFTER     pooling
+
+Model Test Baseline Model:
+
+  Test statistic                              5792.234    2650.832
+  Degrees of freedom                               136         136
+  P-value                                        0.000       0.000
+  Scaling correction factor                                  2.249
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.965       0.906
+  Tucker-Lewis Index (TLI)                       0.962       0.899
+                                                                  
+  Robust Comparative Fit Index (CFI)                            NA
+  Robust Tucker-Lewis Index (TLI)                               NA
+  Bentler-Bonett Non-normed Fit Index (NNFI)     0.962          NA
+  Bentler-Bonett Normed Fit Index (NFI)          0.944       0.864
+  Parsimony Normed Fit Index (PNFI)              0.875       0.800
+  Bollen&#39;s Relative Fit Index (RFI)              0.940       0.853
+  Bollen&#39;s Incremental Fit Index (IFI)           0.965       0.907
+  Relative Noncentrality Index (RNI)             0.965          NA
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.085       0.092
+  90 Percent confidence interval - lower         0.074       0.081
+  90 Percent confidence interval - upper         0.096       0.104
+  P-value H_0: RMSEA &lt;= 0.050                    0.000       0.000
+  P-value H_0: RMSEA &gt;= 0.080                    0.766       0.966
+                                                                  
+  Robust RMSEA                                                  NA
+  90 Percent confidence interval - lower                        NA
+  90 Percent confidence interval - upper                        NA
+  P-value H_0: Robust RMSEA &lt;= 0.050                            NA
+  P-value H_0: Robust RMSEA &gt;= 0.080                            NA
+
+Standardized Root Mean Square Residual:
+
+  RMR                                            0.089       0.089
+  RMR (No Mean)                                  0.085       0.085
+  SRMR                                           0.085       0.085
+
+Weighted Root Mean Square Residual:
+
+  WRMR                                           1.215       1.215
+
+Goodness of Fit Index:
+
+  Goodness of Fit Index (GFI)                    0.904            
+  90 Percent confidence interval - lower         0.879            
+  90 Percent confidence interval - upper         0.926            
+                                                                  
+  Robust GFI                                                    NA
+  90 Percent confidence interval - lower                        NA
+  90 Percent confidence interval - upper                        NA
+
+Other Fit Indices:
+
+  Hoelter Critical N (CN) alpha = 0.05          104.349     104.349
+  Hoelter Critical N (CN) alpha = 0.01          112.878     112.878
+                                                                   
+  Goodness of Fit Index LISREL (GFI)              0.973       0.973
+  Adjusted Goodness of Fit Index LISREL (AGFI)    0.952       0.952
+  Parsimony Goodness of Fit Index (PGFI)          0.557       0.557
+                                                                   
+  McDonald Fit Index (MFI)                        0.635       0.635
+                                                                   
+
+Parameter Estimates:
+
+  Parameterization                               Delta
+  Standard errors                                 Robust.sem
+  Information                                       Expected
+  Information saturated (h1) model              Unstructured
+                                                            
+  Pooled across imputations             Rubin&#39;s (1987) rules
+  Augment within-imputation variance    Scale by average RIV
+  Wald test for pooled parameters         t(df) distribution
+
+  Pooled t statistics with df &gt;= 1000 are displayed with
+  df = Inf(inity) to save space. Although the t distribution
+  with large df closely approximates a standard normal
+  distribution, exact df for reporting these t tests can be
+  obtained from parameterEstimates.mi() 
+
+
+Latent Variables:
+                   Estimate  Std.Err  t-value       df  P(&gt;|t|)   Std.lv
+  self_ef =~                                                            
+    Q29_1             0.607    0.057   10.691      Inf    0.000    0.607
+    Q29_2             0.679    0.049   13.868      Inf    0.000    0.679
+    Q29_3             0.591    0.052   11.426      Inf    0.000    0.591
+    Q29_4             0.643    0.050   12.922      Inf    0.000    0.643
+  int_mot =~                                                            
+    Q18_1             0.719    0.047   15.436      Inf    0.000    0.888
+    Q18_2             0.796    0.052   15.175      Inf    0.000    0.983
+    Q18_3             0.606    0.051   11.803      Inf    0.000    0.748
+    Q18_4             0.514    0.052    9.863      Inf    0.000    0.635
+  recog =~                                                              
+    Q19_1             0.385    0.050    7.711      Inf    0.000    0.602
+    Q19_2             0.478    0.063    7.605      Inf    0.000    0.748
+    Q19_3             0.475    0.065    7.270      Inf    0.000    0.744
+  sense_bel =~                                                          
+    Q5_1              0.861    0.030   28.673      Inf    0.000    0.861
+    Q5_2              0.869    0.021   40.434      Inf    0.000    0.869
+    Q5_3              0.803    0.030   26.994      Inf    0.000    0.803
+    Q5_4              0.753    0.038   19.866      Inf    0.000    0.753
+    Q5_5              0.728    0.037   19.578      Inf    0.000    0.728
+  Std.all
+         
+    0.607
+    0.679
+    0.591
+    0.643
+         
+    0.880
+    0.973
+    0.743
+    0.632
+         
+    0.595
+    0.736
+    0.732
+         
+    0.861
+    0.869
+    0.803
+    0.753
+    0.728
+
+Regressions:
+                   Estimate  Std.Err  t-value       df  P(&gt;|t|)   Std.lv
+  int_mot ~                                                             
+    self_ef           0.701    0.116    6.028      Inf    0.000    0.568
+    Q13              -0.365    0.203   -1.800      Inf    0.072   -0.295
+  recog ~                                                               
+    int_mot          -0.021    0.123   -0.167      Inf    0.867   -0.016
+    self_ef           1.156    0.227    5.094      Inf    0.000    0.739
+    Q13              -0.766    0.283   -2.710      Inf    0.007   -0.490
+  Q17_1 ~                                                               
+    recog             0.238    0.095    2.509      Inf    0.012    0.372
+    int_mot           0.396    0.061    6.547      Inf    0.000    0.490
+    self_ef          -0.127    0.238   -0.533      Inf    0.594   -0.127
+    sense_bel         0.187    0.098    1.918      Inf    0.055    0.187
+    Q13              -0.136    0.155   -0.882      Inf    0.378   -0.136
+  Std.all
+         
+    0.568
+   -0.147
+         
+   -0.016
+    0.739
+   -0.244
+         
+    0.362
+    0.477
+   -0.124
+    0.182
+   -0.066
+
+Covariances:
+                   Estimate  Std.Err  t-value       df  P(&gt;|t|)   Std.lv
+  self_ef ~~                                                            
+    sense_bel         0.727    0.045   16.081      Inf    0.000    0.727
+  Std.all
+         
+    0.727
+
+Thresholds:
+                   Estimate  Std.Err  t-value       df  P(&gt;|t|)   Std.lv
+    Q29_1|t1         -1.673    0.165  -10.139      Inf    0.000   -1.673
+    Q29_1|t2         -1.123    0.138   -8.131      Inf    0.000   -1.123
+    Q29_1|t3         -0.537    0.115   -4.679      Inf    0.000   -0.537
+    Q29_1|t4          1.010    0.126    8.013      Inf    0.000    1.010
+    Q29_2|t1         -2.295    0.248   -9.253      Inf    0.000   -2.295
+    Q29_2|t2         -1.445    0.149   -9.728      Inf    0.000   -1.445
+    Q29_2|t3         -0.841    0.122   -6.900      Inf    0.000   -0.841
+    Q29_2|t4          1.089    0.130    8.357      Inf    0.000    1.089
+    Q29_3|t1         -2.785    0.390   -7.142      Inf    0.000   -2.785
+    Q29_3|t2         -1.616    0.144  -11.225      Inf    0.000   -1.616
+    Q29_3|t3         -1.049    0.122   -8.581      Inf    0.000   -1.049
+    Q29_3|t4          0.179    0.110    1.630      Inf    0.103    0.179
+    Q29_4|t1         -2.845    0.387   -7.342      Inf    0.000   -2.845
+    Q29_4|t2         -1.407    0.142   -9.903      Inf    0.000   -1.407
+    Q29_4|t3         -0.473    0.112   -4.237      Inf    0.000   -0.473
+    Q29_4|t4          0.892    0.119    7.471      Inf    0.000    0.892
+    Q18_1|t1         -2.262    0.236   -9.596      Inf    0.000   -2.262
+    Q18_1|t2         -1.649    0.159  -10.405      Inf    0.000   -1.649
+    Q18_1|t3         -0.435    0.118   -3.694      Inf    0.000   -0.435
+    Q18_2|t1         -2.534    0.275   -9.204      Inf    0.000   -2.534
+    Q18_2|t2         -2.382    0.228  -10.455      Inf    0.000   -2.382
+    Q18_2|t3         -2.028    0.209   -9.727      Inf    0.000   -2.028
+    Q18_2|t4         -0.758    0.133   -5.716      Inf    0.000   -0.758
+    Q18_3|t1         -2.255    0.200  -11.291      Inf    0.000   -2.255
+    Q18_3|t2         -1.498    0.146  -10.227      Inf    0.000   -1.498
+    Q18_3|t3         -1.086    0.128   -8.495      Inf    0.000   -1.086
+    Q18_3|t4          0.006    0.111    0.057      Inf    0.955    0.006
+    Q18_4|t1         -2.279    0.277   -8.230      Inf    0.000   -2.279
+    Q18_4|t2         -1.764    0.175  -10.076      Inf    0.000   -1.764
+    Q18_4|t3         -0.930    0.123   -7.535      Inf    0.000   -0.930
+    Q18_4|t4          0.236    0.113    2.093      Inf    0.036    0.236
+    Q19_1|t1         -2.250    0.212  -10.595      Inf    0.000   -2.250
+    Q19_1|t2         -1.544    0.143  -10.815      Inf    0.000   -1.544
+    Q19_1|t3         -0.937    0.121   -7.773      Inf    0.000   -0.937
+    Q19_1|t4          0.057    0.110    0.517      Inf    0.605    0.057
+    Q19_2|t1         -2.618    0.313   -8.358      Inf    0.000   -2.618
+    Q19_2|t2         -1.494    0.156   -9.565      Inf    0.000   -1.494
+    Q19_2|t3         -0.799    0.122   -6.563      Inf    0.000   -0.799
+    Q19_2|t4          0.158    0.113    1.401      Inf    0.161    0.158
+    Q19_3|t1         -1.956    0.196  -10.002      Inf    0.000   -1.956
+    Q19_3|t2         -1.431    0.150   -9.569      Inf    0.000   -1.431
+    Q19_3|t3          0.368    0.114    3.232      Inf    0.001    0.368
+    Q19_3|t4          1.396    0.143    9.762      Inf    0.000    1.396
+    Q5_1|t1          -1.768    0.152  -11.660      Inf    0.000   -1.768
+    Q5_1|t2          -0.706    0.115   -6.120      Inf    0.000   -0.706
+    Q5_1|t3           0.019    0.108    0.175      Inf    0.861    0.019
+    Q5_1|t4           1.098    0.127    8.643      Inf    0.000    1.098
+    Q5_2|t1          -1.934    0.183  -10.545      Inf    0.000   -1.934
+    Q5_2|t2          -1.172    0.127   -9.242      Inf    0.000   -1.172
+    Q5_2|t3          -0.273    0.108   -2.525      Inf    0.012   -0.273
+    Q5_2|t4           0.883    0.117    7.523      Inf    0.000    0.883
+    Q5_3|t1          -2.057    0.200  -10.289      Inf    0.000   -2.057
+    Q5_3|t2          -1.327    0.152   -8.756      Inf    0.000   -1.327
+    Q5_3|t3          -0.136    0.111   -1.223      Inf    0.221   -0.136
+    Q5_3|t4           0.884    0.121    7.284      Inf    0.000    0.884
+    Q5_4|t1          -1.691    0.151  -11.224      Inf    0.000   -1.691
+    Q5_4|t2          -0.899    0.123   -7.301      Inf    0.000   -0.899
+    Q5_4|t3          -0.276    0.110   -2.501      Inf    0.012   -0.276
+    Q5_4|t4           0.749    0.118    6.354      Inf    0.000    0.749
+    Q5_5|t1          -2.022    0.197  -10.257      Inf    0.000   -2.022
+    Q5_5|t2          -1.253    0.128   -9.758      Inf    0.000   -1.253
+    Q5_5|t3          -0.144    0.107   -1.343      Inf    0.179   -0.144
+  Std.all
+   -1.673
+   -1.123
+   -0.537
+    1.010
+   -2.295
+   -1.445
+   -0.841
+    1.089
+   -2.785
+   -1.616
+   -1.049
+    0.179
+   -2.845
+   -1.407
+   -0.473
+    0.892
+   -2.243
+   -1.635
+   -0.431
+   -2.508
+   -2.358
+   -2.007
+   -0.750
+   -2.241
+   -1.489
+   -1.080
+    0.006
+   -2.269
+   -1.756
+   -0.926
+    0.235
+   -2.226
+   -1.528
+   -0.928
+    0.056
+   -2.576
+   -1.470
+   -0.786
+    0.156
+   -1.925
+   -1.409
+    0.362
+    1.374
+   -1.768
+   -0.706
+    0.019
+    1.098
+   -1.934
+   -1.172
+   -0.273
+    0.883
+   -2.057
+   -1.327
+   -0.136
+    0.884
+   -1.691
+   -0.899
+   -0.276
+    0.749
+   -2.022
+   -1.253
+   -0.144
+ [ reached &#39;max&#39; / getOption(&quot;max.print&quot;) -- omitted 5 rows ]
+
+Variances:
+                   Estimate  Std.Err  t-value       df  P(&gt;|t|)   Std.lv
+   .Q29_1             0.632                                        0.632
+   .Q29_2             0.539                                        0.539
+   .Q29_3             0.651                                        0.651
+   .Q29_4             0.586                                        0.586
+   .Q18_1             0.229                                        0.229
+   .Q18_2             0.054                                        0.054
+   .Q18_3             0.453                                        0.453
+   .Q18_4             0.605                                        0.605
+   .Q19_1             0.659                                        0.659
+   .Q19_2             0.473                                        0.473
+   .Q19_3             0.479                                        0.479
+   .Q5_1              0.259                                        0.259
+   .Q5_2              0.245                                        0.245
+   .Q5_3              0.355                                        0.355
+   .Q5_4              0.434                                        0.434
+   .Q5_5              0.470                                        0.470
+   .Q17_1             0.461                                        0.461
+    self_ef           1.000                                        1.000
+   .int_mot           1.000                                        0.656
+   .recog             1.000                                        0.408
+    sense_bel         1.000                                        1.000
+  Std.all
+    0.632
+    0.539
+    0.651
+    0.586
+    0.225
+    0.053
+    0.447
+    0.600
+    0.645
+    0.458
+    0.464
+    0.259
+    0.245
+    0.355
+    0.434
+    0.470
+    0.438
+    1.000
+    0.656
+    0.408
+    1.000</code></pre>
+</div>
 </div>
 <p>Summary of fit:</p>
 <table class="caption-top table">
@@ -6234,18 +6610,26 @@ Variances:
 </tbody>
 </table>
 <p>In the ordinal DWLS/WLSMV SEM (n = 220 used of 269 total, m = 30 imputations, D2 pooling), measurement loadings remain strong (.578 to .974). Standard CFI (.941) and TLI (.936) are acceptable, while scaled fit indices (.839 CFI, .827 TLI, .083 RMSEA, .087 SRMR, 1.132 WRMR) are weaker. Q17_1 (“see myself as a physicist”) is predicted by interest/motivation, recognition, and sense of belonging.</p>
+<p>This is not great fit - things to try:</p>
+<ul>
+<li>include gender (<code>Q13</code>) in the imputation</li>
+<li>check the measurement model - potenital issues with <code>Q18_2</code></li>
+<li>some response categories are spare - e.g. Q29_4|t1 = -2.845 and Q29_3|t1 = -2.785 which means &lt;0.3% of respondents selecting the lowest response category (roughly 0–1 people out of 220). We could collapase categories - e.g. strongly disagree and disagree</li>
+<li>check structural model - no path from <code>sense_bel</code> to <code>int_mot</code> or <code>recog</code>?</li>
+<li>pool.robust = TRUE in summary()</li>
+</ul>
 </section>
 <section id="plot-the-sem" class="level3">
 <h3 class="anchored" data-anchor-id="plot-the-sem">Plot the SEM</h3>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb54"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a><span class="fu">semPaths</span>(fit_sem_mi, </span>
-<span id="cb54-2"><a href="#cb54-2" aria-hidden="true" tabindex="-1"></a>          <span class="at">what =</span> <span class="st">&quot;std&quot;</span>, </span>
-<span id="cb54-3"><a href="#cb54-3" aria-hidden="true" tabindex="-1"></a>          <span class="at">layout =</span> <span class="st">&quot;tree&quot;</span>, </span>
-<span id="cb54-4"><a href="#cb54-4" aria-hidden="true" tabindex="-1"></a>          <span class="at">rotation =</span> <span class="dv">2</span>, </span>
-<span id="cb54-5"><a href="#cb54-5" aria-hidden="true" tabindex="-1"></a>          <span class="at">edge.label.cex =</span> <span class="fl">0.8</span>, </span>
-<span id="cb54-6"><a href="#cb54-6" aria-hidden="true" tabindex="-1"></a>          <span class="at">sizeMan =</span> <span class="dv">6</span>, </span>
-<span id="cb54-7"><a href="#cb54-7" aria-hidden="true" tabindex="-1"></a>          <span class="at">sizeLat =</span> <span class="dv">8</span>, </span>
-<span id="cb54-8"><a href="#cb54-8" aria-hidden="true" tabindex="-1"></a>          <span class="at">nCharNodes =</span> <span class="dv">0</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb55"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a><span class="fu">semPaths</span>(fit_sem_mi, </span>
+<span id="cb55-2"><a href="#cb55-2" aria-hidden="true" tabindex="-1"></a>          <span class="at">what =</span> <span class="st">&quot;std&quot;</span>, </span>
+<span id="cb55-3"><a href="#cb55-3" aria-hidden="true" tabindex="-1"></a>          <span class="at">layout =</span> <span class="st">&quot;tree&quot;</span>, </span>
+<span id="cb55-4"><a href="#cb55-4" aria-hidden="true" tabindex="-1"></a>          <span class="at">rotation =</span> <span class="dv">2</span>, </span>
+<span id="cb55-5"><a href="#cb55-5" aria-hidden="true" tabindex="-1"></a>          <span class="at">edge.label.cex =</span> <span class="fl">0.8</span>, </span>
+<span id="cb55-6"><a href="#cb55-6" aria-hidden="true" tabindex="-1"></a>          <span class="at">sizeMan =</span> <span class="dv">6</span>, </span>
+<span id="cb55-7"><a href="#cb55-7" aria-hidden="true" tabindex="-1"></a>          <span class="at">sizeLat =</span> <span class="dv">8</span>, </span>
+<span id="cb55-8"><a href="#cb55-8" aria-hidden="true" tabindex="-1"></a>          <span class="at">nCharNodes =</span> <span class="dv">0</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -6256,17 +6640,17 @@ Variances:
 </div>
 <p>We can plot only the structural model by setting <code>structural = TRUE</code>. This hides the observed variables and shows only the latent variables and their relationships.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb55"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a><span class="fu">semPaths</span>(</span>
-<span id="cb55-2"><a href="#cb55-2" aria-hidden="true" tabindex="-1"></a>  fit_sem_mi,</span>
-<span id="cb55-3"><a href="#cb55-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">what =</span> <span class="st">&quot;std&quot;</span>,</span>
-<span id="cb55-4"><a href="#cb55-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">structural =</span> <span class="cn">TRUE</span>,</span>
-<span id="cb55-5"><a href="#cb55-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">residuals =</span> <span class="cn">FALSE</span>,</span>
-<span id="cb55-6"><a href="#cb55-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">layout =</span> <span class="st">&quot;tree&quot;</span>,       </span>
-<span id="cb55-7"><a href="#cb55-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">edge.label.cex =</span> <span class="fl">0.9</span>,</span>
-<span id="cb55-8"><a href="#cb55-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">sizeLat =</span> <span class="dv">10</span>,</span>
-<span id="cb55-9"><a href="#cb55-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">nCharNodes =</span> <span class="dv">0</span>,</span>
-<span id="cb55-10"><a href="#cb55-10" aria-hidden="true" tabindex="-1"></a>  <span class="at">posCol =</span> <span class="fu">c</span>(<span class="st">&quot;#0072B2&quot;</span>, <span class="st">&quot;#D55E00&quot;</span>)</span>
-<span id="cb55-11"><a href="#cb55-11" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb56"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a><span class="fu">semPaths</span>(</span>
+<span id="cb56-2"><a href="#cb56-2" aria-hidden="true" tabindex="-1"></a>  fit_sem_mi,</span>
+<span id="cb56-3"><a href="#cb56-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">what =</span> <span class="st">&quot;std&quot;</span>,</span>
+<span id="cb56-4"><a href="#cb56-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">structural =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb56-5"><a href="#cb56-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">residuals =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb56-6"><a href="#cb56-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">layout =</span> <span class="st">&quot;tree&quot;</span>,       </span>
+<span id="cb56-7"><a href="#cb56-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">edge.label.cex =</span> <span class="fl">0.9</span>,</span>
+<span id="cb56-8"><a href="#cb56-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">sizeLat =</span> <span class="dv">10</span>,</span>
+<span id="cb56-9"><a href="#cb56-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">nCharNodes =</span> <span class="dv">0</span>,</span>
+<span id="cb56-10"><a href="#cb56-10" aria-hidden="true" tabindex="-1"></a>  <span class="at">posCol =</span> <span class="fu">c</span>(<span class="st">&quot;#0072B2&quot;</span>, <span class="st">&quot;#D55E00&quot;</span>)</span>
+<span id="cb56-11"><a href="#cb56-11" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -6281,121 +6665,121 @@ Variances:
 <h2 class="anchored" data-anchor-id="custom-plot">Custom plot</h2>
 <p>There doesn’t seem to be a good way to include the low measured variables (gender and identity) so make a custom plot</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb56"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a>pe <span class="ot">&lt;-</span> <span class="fu">parameterEstimates.mi</span>(fit_sem_mi, <span class="at">standardized =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb56-2"><a href="#cb56-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb56-3"><a href="#cb56-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Spacious coordinates so circles/boxes never touch or cover arrows</span></span>
-<span id="cb56-4"><a href="#cb56-4" aria-hidden="true" tabindex="-1"></a>nodes <span class="ot">&lt;-</span> tibble<span class="sc">::</span><span class="fu">tribble</span>(</span>
-<span id="cb56-5"><a href="#cb56-5" aria-hidden="true" tabindex="-1"></a>  <span class="sc">~</span>name,       <span class="sc">~</span>label,                   <span class="sc">~</span>x,    <span class="sc">~</span>y,    <span class="sc">~</span>shape,   <span class="sc">~</span>w,    <span class="sc">~</span>h,    <span class="sc">~</span>fill,     <span class="sc">~</span>border,</span>
-<span id="cb56-6"><a href="#cb56-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q13&quot;</span>,       <span class="st">&quot;Gender</span><span class="sc">\n</span><span class="st">(Q13)&quot;</span>,          <span class="fl">1.5</span>,   <span class="fl">9.8</span>,   <span class="st">&quot;rect&quot;</span>,   <span class="fl">2.2</span>,   <span class="fl">1.2</span>,   <span class="st">&quot;#FFF8EE&quot;</span>, <span class="st">&quot;#333333&quot;</span>,</span>
-<span id="cb56-7"><a href="#cb56-7" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;self_ef&quot;</span>,   <span class="st">&quot;Self-</span><span class="sc">\n</span><span class="st">Efficacy&quot;</span>,         <span class="fl">5.2</span>,   <span class="fl">7.8</span>,   <span class="st">&quot;circle&quot;</span>, <span class="fl">2.2</span>,   <span class="fl">2.2</span>,   <span class="st">&quot;#F2F6FA&quot;</span>, <span class="st">&quot;#0072B2&quot;</span>,</span>
-<span id="cb56-8"><a href="#cb56-8" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;sense_bel&quot;</span>, <span class="st">&quot;Sense of</span><span class="sc">\n</span><span class="st">Belonging&quot;</span>,    <span class="fl">5.2</span>,   <span class="fl">2.2</span>,   <span class="st">&quot;circle&quot;</span>, <span class="fl">2.2</span>,   <span class="fl">2.2</span>,   <span class="st">&quot;#F2F6FA&quot;</span>, <span class="st">&quot;#0072B2&quot;</span>,</span>
-<span id="cb56-9"><a href="#cb56-9" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;int_mot&quot;</span>,   <span class="st">&quot;Interest /</span><span class="sc">\n</span><span class="st">Motivation&quot;</span>, <span class="fl">10.2</span>,  <span class="fl">9.8</span>,   <span class="st">&quot;circle&quot;</span>, <span class="fl">2.3</span>,   <span class="fl">2.3</span>,   <span class="st">&quot;#F2F6FA&quot;</span>, <span class="st">&quot;#0072B2&quot;</span>,</span>
-<span id="cb56-10"><a href="#cb56-10" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;recog&quot;</span>,     <span class="st">&quot;Recognition&quot;</span>,            <span class="fl">10.2</span>,  <span class="fl">4.2</span>,   <span class="st">&quot;circle&quot;</span>, <span class="fl">2.2</span>,   <span class="fl">2.2</span>,   <span class="st">&quot;#F2F6FA&quot;</span>, <span class="st">&quot;#0072B2&quot;</span>,</span>
-<span id="cb56-11"><a href="#cb56-11" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;Physicist ID</span><span class="sc">\n</span><span class="st">(Q17_1)&quot;</span>,   <span class="fl">14.4</span>,  <span class="fl">6.8</span>,   <span class="st">&quot;rect&quot;</span>,   <span class="fl">2.3</span>,   <span class="fl">1.2</span>,   <span class="st">&quot;#FFF8EE&quot;</span>, <span class="st">&quot;#333333&quot;</span></span>
-<span id="cb56-12"><a href="#cb56-12" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb56-13"><a href="#cb56-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb56-14"><a href="#cb56-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Anchor point along each edge (pos_t) and open label position (x_lab, y_lab)</span></span>
-<span id="cb56-15"><a href="#cb56-15" aria-hidden="true" tabindex="-1"></a>edge_layout <span class="ot">&lt;-</span> tibble<span class="sc">::</span><span class="fu">tribble</span>(</span>
-<span id="cb56-16"><a href="#cb56-16" aria-hidden="true" tabindex="-1"></a>  <span class="sc">~</span>lhs,        <span class="sc">~</span>op,  <span class="sc">~</span>rhs,        <span class="sc">~</span>pos_t, <span class="sc">~</span>x_lab, <span class="sc">~</span>y_lab,</span>
-<span id="cb56-17"><a href="#cb56-17" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;int_mot&quot;</span>,   <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;self_ef&quot;</span>,   <span class="fl">0.52</span>,   <span class="fl">7.7</span>,    <span class="fl">9.35</span>,</span>
-<span id="cb56-18"><a href="#cb56-18" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;int_mot&quot;</span>,   <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;Q13&quot;</span>,       <span class="fl">0.55</span>,   <span class="fl">5.8</span>,    <span class="fl">10.45</span>,</span>
-<span id="cb56-19"><a href="#cb56-19" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;recog&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;self_ef&quot;</span>,   <span class="fl">0.48</span>,   <span class="fl">7.3</span>,    <span class="fl">5.65</span>,</span>
-<span id="cb56-20"><a href="#cb56-20" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;recog&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;int_mot&quot;</span>,   <span class="fl">0.52</span>,   <span class="fl">11.35</span>,  <span class="fl">7.00</span>,   <span class="co"># -0.03 (recog ~ int_mot)</span></span>
-<span id="cb56-21"><a href="#cb56-21" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;recog&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;Q13&quot;</span>,       <span class="fl">0.42</span>,   <span class="fl">3.3</span>,    <span class="fl">6.65</span>,   <span class="co"># -0.27 (recog ~ Q13)</span></span>
-<span id="cb56-22"><a href="#cb56-22" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;int_mot&quot;</span>,   <span class="fl">0.52</span>,   <span class="fl">12.85</span>,  <span class="fl">8.95</span>,   <span class="co">#  0.54 (Q17_1 ~ int_mot)</span></span>
-<span id="cb56-23"><a href="#cb56-23" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;recog&quot;</span>,     <span class="fl">0.55</span>,   <span class="fl">12.85</span>,  <span class="fl">4.80</span>,   <span class="co">#  0.46 (Q17_1 ~ recog)</span></span>
-<span id="cb56-24"><a href="#cb56-24" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;self_ef&quot;</span>,   <span class="fl">0.62</span>,   <span class="fl">11.35</span>,  <span class="fl">8.05</span>,   <span class="co"># -0.30 (Q17_1 ~ self_ef)</span></span>
-<span id="cb56-25"><a href="#cb56-25" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;sense_bel&quot;</span>, <span class="fl">0.56</span>,   <span class="fl">11.35</span>,  <span class="fl">3.15</span>,   <span class="co">#  0.22 (Q17_1 ~ sense_bel)</span></span>
-<span id="cb56-26"><a href="#cb56-26" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;Q13&quot;</span>,       <span class="fl">0.72</span>,   <span class="fl">11.65</span>,  <span class="fl">5.85</span>,   <span class="co"># -0.01 (Q17_1 ~ Q13)</span></span>
-<span id="cb56-27"><a href="#cb56-27" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;self_ef&quot;</span>,   <span class="st">&quot;~~&quot;</span>, <span class="st">&quot;sense_bel&quot;</span>, <span class="fl">0.50</span>,   <span class="fl">3.3</span>,    <span class="fl">5.00</span>    <span class="co">#  0.71 (covariance)</span></span>
-<span id="cb56-28"><a href="#cb56-28" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb56-29"><a href="#cb56-29" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb56-30"><a href="#cb56-30" aria-hidden="true" tabindex="-1"></a>edges <span class="ot">&lt;-</span> pe <span class="sc">%&gt;%</span></span>
-<span id="cb56-31"><a href="#cb56-31" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(</span>
-<span id="cb56-32"><a href="#cb56-32" aria-hidden="true" tabindex="-1"></a>    op <span class="sc">==</span> <span class="st">&quot;~&quot;</span> <span class="sc">|</span> (op <span class="sc">==</span> <span class="st">&quot;~~&quot;</span> <span class="sc">&amp;</span> lhs <span class="sc">!=</span> rhs),</span>
-<span id="cb56-33"><a href="#cb56-33" aria-hidden="true" tabindex="-1"></a>    lhs <span class="sc">%in%</span> nodes<span class="sc">$</span>name,</span>
-<span id="cb56-34"><a href="#cb56-34" aria-hidden="true" tabindex="-1"></a>    rhs <span class="sc">%in%</span> nodes<span class="sc">$</span>name</span>
-<span id="cb56-35"><a href="#cb56-35" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
-<span id="cb56-36"><a href="#cb56-36" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(nodes <span class="sc">%&gt;%</span> <span class="fu">select</span>(name, <span class="at">x_to =</span> x, <span class="at">y_to =</span> y), <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;lhs&quot;</span> <span class="ot">=</span> <span class="st">&quot;name&quot;</span>)) <span class="sc">%&gt;%</span></span>
-<span id="cb56-37"><a href="#cb56-37" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(nodes <span class="sc">%&gt;%</span> <span class="fu">select</span>(name, <span class="at">x_from =</span> x, <span class="at">y_from =</span> y), <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;rhs&quot;</span> <span class="ot">=</span> <span class="st">&quot;name&quot;</span>)) <span class="sc">%&gt;%</span></span>
-<span id="cb56-38"><a href="#cb56-38" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(edge_layout, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;lhs&quot;</span>, <span class="st">&quot;op&quot;</span>, <span class="st">&quot;rhs&quot;</span>)) <span class="sc">%&gt;%</span></span>
-<span id="cb56-39"><a href="#cb56-39" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
-<span id="cb56-40"><a href="#cb56-40" aria-hidden="true" tabindex="-1"></a>    <span class="at">pos_t =</span> <span class="fu">ifelse</span>(<span class="fu">is.na</span>(pos_t), <span class="fl">0.5</span>, pos_t),</span>
-<span id="cb56-41"><a href="#cb56-41" aria-hidden="true" tabindex="-1"></a>    <span class="at">x_anc =</span> x_from <span class="sc">+</span> pos_t <span class="sc">*</span> (x_to <span class="sc">-</span> x_from),</span>
-<span id="cb56-42"><a href="#cb56-42" aria-hidden="true" tabindex="-1"></a>    <span class="at">y_anc =</span> <span class="fu">ifelse</span>(op <span class="sc">==</span> <span class="st">&quot;~~&quot;</span>, (y_from <span class="sc">+</span> y_to) <span class="sc">/</span> <span class="dv">2</span>, y_from <span class="sc">+</span> pos_t <span class="sc">*</span> (y_to <span class="sc">-</span> y_from)),</span>
-<span id="cb56-43"><a href="#cb56-43" aria-hidden="true" tabindex="-1"></a>    <span class="at">x_lab =</span> <span class="fu">ifelse</span>(<span class="fu">is.na</span>(x_lab), x_anc, x_lab),</span>
-<span id="cb56-44"><a href="#cb56-44" aria-hidden="true" tabindex="-1"></a>    <span class="at">y_lab =</span> <span class="fu">ifelse</span>(<span class="fu">is.na</span>(y_lab), y_anc <span class="sc">+</span> <span class="fl">0.35</span>, y_lab),</span>
-<span id="cb56-45"><a href="#cb56-45" aria-hidden="true" tabindex="-1"></a>    <span class="at">p_clean =</span> <span class="fu">ifelse</span>(<span class="fu">is.na</span>(pvalue), <span class="dv">1</span>, pvalue),</span>
-<span id="cb56-46"><a href="#cb56-46" aria-hidden="true" tabindex="-1"></a>    <span class="at">stars =</span> <span class="fu">case_when</span>(</span>
-<span id="cb56-47"><a href="#cb56-47" aria-hidden="true" tabindex="-1"></a>      p_clean <span class="sc">&lt;</span> .<span class="dv">001</span> <span class="sc">~</span> <span class="st">&quot;***&quot;</span>,</span>
-<span id="cb56-48"><a href="#cb56-48" aria-hidden="true" tabindex="-1"></a>      p_clean <span class="sc">&lt;</span> .<span class="dv">01</span>  <span class="sc">~</span> <span class="st">&quot;**&quot;</span>,</span>
-<span id="cb56-49"><a href="#cb56-49" aria-hidden="true" tabindex="-1"></a>      p_clean <span class="sc">&lt;</span> .<span class="dv">05</span>  <span class="sc">~</span> <span class="st">&quot;*&quot;</span>,</span>
-<span id="cb56-50"><a href="#cb56-50" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span>           <span class="sc">~</span> <span class="st">&quot;&quot;</span></span>
-<span id="cb56-51"><a href="#cb56-51" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb56-52"><a href="#cb56-52" aria-hidden="true" tabindex="-1"></a>    <span class="at">label_txt =</span> <span class="fu">sprintf</span>(<span class="st">&quot;%.2f%s&quot;</span>, std.all, stars),</span>
-<span id="cb56-53"><a href="#cb56-53" aria-hidden="true" tabindex="-1"></a>    <span class="at">edge_col =</span> <span class="fu">ifelse</span>(std.all <span class="sc">&gt;=</span> <span class="dv">0</span>, <span class="st">&quot;#0072B2&quot;</span>, <span class="st">&quot;#D55E00&quot;</span>)</span>
-<span id="cb56-54"><a href="#cb56-54" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb56-55"><a href="#cb56-55" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb56-56"><a href="#cb56-56" aria-hidden="true" tabindex="-1"></a>p_sem <span class="ot">&lt;-</span> <span class="fu">ggplot</span>() <span class="sc">+</span></span>
-<span id="cb56-57"><a href="#cb56-57" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Structural paths</span></span>
-<span id="cb56-58"><a href="#cb56-58" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_segment</span>(</span>
-<span id="cb56-59"><a href="#cb56-59" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> <span class="fu">filter</span>(edges, op <span class="sc">==</span> <span class="st">&quot;~&quot;</span>),</span>
-<span id="cb56-60"><a href="#cb56-60" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
-<span id="cb56-61"><a href="#cb56-61" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> x_from, <span class="at">y =</span> y_from,</span>
-<span id="cb56-62"><a href="#cb56-62" aria-hidden="true" tabindex="-1"></a>      <span class="at">xend =</span> x_to, <span class="at">yend =</span> y_to,</span>
-<span id="cb56-63"><a href="#cb56-63" aria-hidden="true" tabindex="-1"></a>      <span class="at">colour =</span> edge_col,</span>
-<span id="cb56-64"><a href="#cb56-64" aria-hidden="true" tabindex="-1"></a>      <span class="at">linewidth =</span> <span class="fu">pmax</span>(<span class="fl">0.6</span>, <span class="fu">abs</span>(std.all) <span class="sc">*</span> <span class="fl">2.0</span>)</span>
-<span id="cb56-65"><a href="#cb56-65" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb56-66"><a href="#cb56-66" aria-hidden="true" tabindex="-1"></a>    <span class="at">arrow =</span> <span class="fu">arrow</span>(<span class="at">length =</span> <span class="fu">unit</span>(<span class="fl">0.22</span>, <span class="st">&quot;cm&quot;</span>), <span class="at">type =</span> <span class="st">&quot;closed&quot;</span>),</span>
-<span id="cb56-67"><a href="#cb56-67" aria-hidden="true" tabindex="-1"></a>    <span class="at">lineend =</span> <span class="st">&quot;round&quot;</span></span>
-<span id="cb56-68"><a href="#cb56-68" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb56-69"><a href="#cb56-69" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Latent covariance curve</span></span>
-<span id="cb56-70"><a href="#cb56-70" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_curve</span>(</span>
-<span id="cb56-71"><a href="#cb56-71" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> <span class="fu">filter</span>(edges, op <span class="sc">==</span> <span class="st">&quot;~~&quot;</span>, lhs <span class="sc">!=</span> rhs),</span>
-<span id="cb56-72"><a href="#cb56-72" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(<span class="at">x =</span> x_from, <span class="at">y =</span> y_from, <span class="at">xend =</span> x_to, <span class="at">yend =</span> y_to, <span class="at">colour =</span> edge_col),</span>
-<span id="cb56-73"><a href="#cb56-73" aria-hidden="true" tabindex="-1"></a>    <span class="at">curvature =</span> <span class="fl">0.25</span>, <span class="at">linetype =</span> <span class="st">&quot;dashed&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.85</span></span>
-<span id="cb56-74"><a href="#cb56-74" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb56-75"><a href="#cb56-75" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Thin leader ticks tying offset labels back to their arrow</span></span>
-<span id="cb56-76"><a href="#cb56-76" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_segment</span>(</span>
-<span id="cb56-77"><a href="#cb56-77" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> edges,</span>
-<span id="cb56-78"><a href="#cb56-78" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(<span class="at">x =</span> x_anc, <span class="at">y =</span> y_anc, <span class="at">xend =</span> x_lab, <span class="at">yend =</span> y_lab),</span>
-<span id="cb56-79"><a href="#cb56-79" aria-hidden="true" tabindex="-1"></a>    <span class="at">colour =</span> <span class="st">&quot;grey65&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.45</span>, <span class="at">linetype =</span> <span class="st">&quot;dotted&quot;</span></span>
-<span id="cb56-80"><a href="#cb56-80" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb56-81"><a href="#cb56-81" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Latent circles</span></span>
-<span id="cb56-82"><a href="#cb56-82" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(</span>
-<span id="cb56-83"><a href="#cb56-83" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> <span class="fu">filter</span>(nodes, shape <span class="sc">==</span> <span class="st">&quot;circle&quot;</span>),</span>
-<span id="cb56-84"><a href="#cb56-84" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(<span class="at">x =</span> x, <span class="at">y =</span> y, <span class="at">fill =</span> fill, <span class="at">colour =</span> border),</span>
-<span id="cb56-85"><a href="#cb56-85" aria-hidden="true" tabindex="-1"></a>    <span class="at">shape =</span> <span class="dv">21</span>, <span class="at">size =</span> <span class="dv">22</span>, <span class="at">stroke =</span> <span class="fl">1.2</span></span>
-<span id="cb56-86"><a href="#cb56-86" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb56-87"><a href="#cb56-87" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Manifest rectangles</span></span>
-<span id="cb56-88"><a href="#cb56-88" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_rect</span>(</span>
-<span id="cb56-89"><a href="#cb56-89" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> <span class="fu">filter</span>(nodes, shape <span class="sc">==</span> <span class="st">&quot;rect&quot;</span>),</span>
-<span id="cb56-90"><a href="#cb56-90" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
-<span id="cb56-91"><a href="#cb56-91" aria-hidden="true" tabindex="-1"></a>      <span class="at">xmin =</span> x <span class="sc">-</span> w <span class="sc">/</span> <span class="dv">2</span>, <span class="at">xmax =</span> x <span class="sc">+</span> w <span class="sc">/</span> <span class="dv">2</span>,</span>
-<span id="cb56-92"><a href="#cb56-92" aria-hidden="true" tabindex="-1"></a>      <span class="at">ymin =</span> y <span class="sc">-</span> h <span class="sc">/</span> <span class="dv">2</span>, <span class="at">ymax =</span> y <span class="sc">+</span> h <span class="sc">/</span> <span class="dv">2</span>,</span>
-<span id="cb56-93"><a href="#cb56-93" aria-hidden="true" tabindex="-1"></a>      <span class="at">fill =</span> fill, <span class="at">colour =</span> border</span>
-<span id="cb56-94"><a href="#cb56-94" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb56-95"><a href="#cb56-95" aria-hidden="true" tabindex="-1"></a>    <span class="at">linewidth =</span> <span class="fl">1.0</span></span>
-<span id="cb56-96"><a href="#cb56-96" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb56-97"><a href="#cb56-97" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Node text</span></span>
-<span id="cb56-98"><a href="#cb56-98" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_text</span>(</span>
-<span id="cb56-99"><a href="#cb56-99" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> nodes,</span>
-<span id="cb56-100"><a href="#cb56-100" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(<span class="at">x =</span> x, <span class="at">y =</span> y, <span class="at">label =</span> label),</span>
-<span id="cb56-101"><a href="#cb56-101" aria-hidden="true" tabindex="-1"></a>    <span class="at">size =</span> <span class="fl">2.8</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">lineheight =</span> <span class="fl">0.95</span>, <span class="at">colour =</span> <span class="st">&quot;#111111&quot;</span></span>
-<span id="cb56-102"><a href="#cb56-102" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb56-103"><a href="#cb56-103" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Coefficient pills</span></span>
-<span id="cb56-104"><a href="#cb56-104" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_label</span>(</span>
-<span id="cb56-105"><a href="#cb56-105" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> edges,</span>
-<span id="cb56-106"><a href="#cb56-106" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(<span class="at">x =</span> x_lab, <span class="at">y =</span> y_lab, <span class="at">label =</span> label_txt, <span class="at">colour =</span> edge_col),</span>
-<span id="cb56-107"><a href="#cb56-107" aria-hidden="true" tabindex="-1"></a>    <span class="at">size =</span> <span class="fl">2.7</span>, <span class="at">linewidth =</span> <span class="fl">0.25</span>, <span class="at">fill =</span> <span class="st">&quot;white&quot;</span>, <span class="at">label.padding =</span> <span class="fu">unit</span>(<span class="fl">0.15</span>, <span class="st">&quot;lines&quot;</span>)</span>
-<span id="cb56-108"><a href="#cb56-108" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb56-109"><a href="#cb56-109" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_fill_identity</span>() <span class="sc">+</span></span>
-<span id="cb56-110"><a href="#cb56-110" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_colour_identity</span>() <span class="sc">+</span></span>
-<span id="cb56-111"><a href="#cb56-111" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_linewidth_identity</span>() <span class="sc">+</span></span>
-<span id="cb56-112"><a href="#cb56-112" aria-hidden="true" tabindex="-1"></a>  <span class="fu">coord_fixed</span>(<span class="at">ratio =</span> <span class="dv">1</span>, <span class="at">xlim =</span> <span class="fu">c</span>(<span class="fl">0.0</span>, <span class="fl">16.0</span>), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="fl">0.5</span>, <span class="fl">11.5</span>)) <span class="sc">+</span></span>
-<span id="cb56-113"><a href="#cb56-113" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_void</span>()</span>
-<span id="cb56-114"><a href="#cb56-114" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb56-115"><a href="#cb56-115" aria-hidden="true" tabindex="-1"></a>p_sem</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb57"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a>pe <span class="ot">&lt;-</span> <span class="fu">parameterEstimates.mi</span>(fit_sem_mi, <span class="at">standardized =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb57-2"><a href="#cb57-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb57-3"><a href="#cb57-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Spacious coordinates so circles/boxes never touch or cover arrows</span></span>
+<span id="cb57-4"><a href="#cb57-4" aria-hidden="true" tabindex="-1"></a>nodes <span class="ot">&lt;-</span> tibble<span class="sc">::</span><span class="fu">tribble</span>(</span>
+<span id="cb57-5"><a href="#cb57-5" aria-hidden="true" tabindex="-1"></a>  <span class="sc">~</span>name,       <span class="sc">~</span>label,                   <span class="sc">~</span>x,    <span class="sc">~</span>y,    <span class="sc">~</span>shape,   <span class="sc">~</span>w,    <span class="sc">~</span>h,    <span class="sc">~</span>fill,     <span class="sc">~</span>border,</span>
+<span id="cb57-6"><a href="#cb57-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q13&quot;</span>,       <span class="st">&quot;Gender</span><span class="sc">\n</span><span class="st">(Q13)&quot;</span>,          <span class="fl">1.5</span>,   <span class="fl">9.8</span>,   <span class="st">&quot;rect&quot;</span>,   <span class="fl">2.2</span>,   <span class="fl">1.2</span>,   <span class="st">&quot;#FFF8EE&quot;</span>, <span class="st">&quot;#333333&quot;</span>,</span>
+<span id="cb57-7"><a href="#cb57-7" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;self_ef&quot;</span>,   <span class="st">&quot;Self-</span><span class="sc">\n</span><span class="st">Efficacy&quot;</span>,         <span class="fl">5.2</span>,   <span class="fl">7.8</span>,   <span class="st">&quot;circle&quot;</span>, <span class="fl">2.2</span>,   <span class="fl">2.2</span>,   <span class="st">&quot;#F2F6FA&quot;</span>, <span class="st">&quot;#0072B2&quot;</span>,</span>
+<span id="cb57-8"><a href="#cb57-8" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;sense_bel&quot;</span>, <span class="st">&quot;Sense of</span><span class="sc">\n</span><span class="st">Belonging&quot;</span>,    <span class="fl">5.2</span>,   <span class="fl">2.2</span>,   <span class="st">&quot;circle&quot;</span>, <span class="fl">2.2</span>,   <span class="fl">2.2</span>,   <span class="st">&quot;#F2F6FA&quot;</span>, <span class="st">&quot;#0072B2&quot;</span>,</span>
+<span id="cb57-9"><a href="#cb57-9" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;int_mot&quot;</span>,   <span class="st">&quot;Interest /</span><span class="sc">\n</span><span class="st">Motivation&quot;</span>, <span class="fl">10.2</span>,  <span class="fl">9.8</span>,   <span class="st">&quot;circle&quot;</span>, <span class="fl">2.3</span>,   <span class="fl">2.3</span>,   <span class="st">&quot;#F2F6FA&quot;</span>, <span class="st">&quot;#0072B2&quot;</span>,</span>
+<span id="cb57-10"><a href="#cb57-10" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;recog&quot;</span>,     <span class="st">&quot;Recognition&quot;</span>,            <span class="fl">10.2</span>,  <span class="fl">4.2</span>,   <span class="st">&quot;circle&quot;</span>, <span class="fl">2.2</span>,   <span class="fl">2.2</span>,   <span class="st">&quot;#F2F6FA&quot;</span>, <span class="st">&quot;#0072B2&quot;</span>,</span>
+<span id="cb57-11"><a href="#cb57-11" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;Physicist ID</span><span class="sc">\n</span><span class="st">(Q17_1)&quot;</span>,   <span class="fl">14.4</span>,  <span class="fl">6.8</span>,   <span class="st">&quot;rect&quot;</span>,   <span class="fl">2.3</span>,   <span class="fl">1.2</span>,   <span class="st">&quot;#FFF8EE&quot;</span>, <span class="st">&quot;#333333&quot;</span></span>
+<span id="cb57-12"><a href="#cb57-12" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb57-13"><a href="#cb57-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb57-14"><a href="#cb57-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Anchor point along each edge (pos_t) and open label position (x_lab, y_lab)</span></span>
+<span id="cb57-15"><a href="#cb57-15" aria-hidden="true" tabindex="-1"></a>edge_layout <span class="ot">&lt;-</span> tibble<span class="sc">::</span><span class="fu">tribble</span>(</span>
+<span id="cb57-16"><a href="#cb57-16" aria-hidden="true" tabindex="-1"></a>  <span class="sc">~</span>lhs,        <span class="sc">~</span>op,  <span class="sc">~</span>rhs,        <span class="sc">~</span>pos_t, <span class="sc">~</span>x_lab, <span class="sc">~</span>y_lab,</span>
+<span id="cb57-17"><a href="#cb57-17" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;int_mot&quot;</span>,   <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;self_ef&quot;</span>,   <span class="fl">0.52</span>,   <span class="fl">7.7</span>,    <span class="fl">9.35</span>,</span>
+<span id="cb57-18"><a href="#cb57-18" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;int_mot&quot;</span>,   <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;Q13&quot;</span>,       <span class="fl">0.55</span>,   <span class="fl">5.8</span>,    <span class="fl">10.45</span>,</span>
+<span id="cb57-19"><a href="#cb57-19" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;recog&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;self_ef&quot;</span>,   <span class="fl">0.48</span>,   <span class="fl">7.3</span>,    <span class="fl">5.65</span>,</span>
+<span id="cb57-20"><a href="#cb57-20" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;recog&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;int_mot&quot;</span>,   <span class="fl">0.52</span>,   <span class="fl">11.35</span>,  <span class="fl">7.00</span>,   <span class="co"># -0.03 (recog ~ int_mot)</span></span>
+<span id="cb57-21"><a href="#cb57-21" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;recog&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;Q13&quot;</span>,       <span class="fl">0.42</span>,   <span class="fl">3.3</span>,    <span class="fl">6.65</span>,   <span class="co"># -0.27 (recog ~ Q13)</span></span>
+<span id="cb57-22"><a href="#cb57-22" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;int_mot&quot;</span>,   <span class="fl">0.52</span>,   <span class="fl">12.85</span>,  <span class="fl">8.95</span>,   <span class="co">#  0.54 (Q17_1 ~ int_mot)</span></span>
+<span id="cb57-23"><a href="#cb57-23" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;recog&quot;</span>,     <span class="fl">0.55</span>,   <span class="fl">12.85</span>,  <span class="fl">4.80</span>,   <span class="co">#  0.46 (Q17_1 ~ recog)</span></span>
+<span id="cb57-24"><a href="#cb57-24" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;self_ef&quot;</span>,   <span class="fl">0.62</span>,   <span class="fl">11.35</span>,  <span class="fl">8.05</span>,   <span class="co"># -0.30 (Q17_1 ~ self_ef)</span></span>
+<span id="cb57-25"><a href="#cb57-25" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;sense_bel&quot;</span>, <span class="fl">0.56</span>,   <span class="fl">11.35</span>,  <span class="fl">3.15</span>,   <span class="co">#  0.22 (Q17_1 ~ sense_bel)</span></span>
+<span id="cb57-26"><a href="#cb57-26" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Q17_1&quot;</span>,     <span class="st">&quot;~&quot;</span>,  <span class="st">&quot;Q13&quot;</span>,       <span class="fl">0.72</span>,   <span class="fl">11.65</span>,  <span class="fl">5.85</span>,   <span class="co"># -0.01 (Q17_1 ~ Q13)</span></span>
+<span id="cb57-27"><a href="#cb57-27" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;self_ef&quot;</span>,   <span class="st">&quot;~~&quot;</span>, <span class="st">&quot;sense_bel&quot;</span>, <span class="fl">0.50</span>,   <span class="fl">3.3</span>,    <span class="fl">5.00</span>    <span class="co">#  0.71 (covariance)</span></span>
+<span id="cb57-28"><a href="#cb57-28" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb57-29"><a href="#cb57-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb57-30"><a href="#cb57-30" aria-hidden="true" tabindex="-1"></a>edges <span class="ot">&lt;-</span> pe <span class="sc">%&gt;%</span></span>
+<span id="cb57-31"><a href="#cb57-31" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(</span>
+<span id="cb57-32"><a href="#cb57-32" aria-hidden="true" tabindex="-1"></a>    op <span class="sc">==</span> <span class="st">&quot;~&quot;</span> <span class="sc">|</span> (op <span class="sc">==</span> <span class="st">&quot;~~&quot;</span> <span class="sc">&amp;</span> lhs <span class="sc">!=</span> rhs),</span>
+<span id="cb57-33"><a href="#cb57-33" aria-hidden="true" tabindex="-1"></a>    lhs <span class="sc">%in%</span> nodes<span class="sc">$</span>name,</span>
+<span id="cb57-34"><a href="#cb57-34" aria-hidden="true" tabindex="-1"></a>    rhs <span class="sc">%in%</span> nodes<span class="sc">$</span>name</span>
+<span id="cb57-35"><a href="#cb57-35" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
+<span id="cb57-36"><a href="#cb57-36" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(nodes <span class="sc">%&gt;%</span> <span class="fu">select</span>(name, <span class="at">x_to =</span> x, <span class="at">y_to =</span> y), <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;lhs&quot;</span> <span class="ot">=</span> <span class="st">&quot;name&quot;</span>)) <span class="sc">%&gt;%</span></span>
+<span id="cb57-37"><a href="#cb57-37" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(nodes <span class="sc">%&gt;%</span> <span class="fu">select</span>(name, <span class="at">x_from =</span> x, <span class="at">y_from =</span> y), <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;rhs&quot;</span> <span class="ot">=</span> <span class="st">&quot;name&quot;</span>)) <span class="sc">%&gt;%</span></span>
+<span id="cb57-38"><a href="#cb57-38" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(edge_layout, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">&quot;lhs&quot;</span>, <span class="st">&quot;op&quot;</span>, <span class="st">&quot;rhs&quot;</span>)) <span class="sc">%&gt;%</span></span>
+<span id="cb57-39"><a href="#cb57-39" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb57-40"><a href="#cb57-40" aria-hidden="true" tabindex="-1"></a>    <span class="at">pos_t =</span> <span class="fu">ifelse</span>(<span class="fu">is.na</span>(pos_t), <span class="fl">0.5</span>, pos_t),</span>
+<span id="cb57-41"><a href="#cb57-41" aria-hidden="true" tabindex="-1"></a>    <span class="at">x_anc =</span> x_from <span class="sc">+</span> pos_t <span class="sc">*</span> (x_to <span class="sc">-</span> x_from),</span>
+<span id="cb57-42"><a href="#cb57-42" aria-hidden="true" tabindex="-1"></a>    <span class="at">y_anc =</span> <span class="fu">ifelse</span>(op <span class="sc">==</span> <span class="st">&quot;~~&quot;</span>, (y_from <span class="sc">+</span> y_to) <span class="sc">/</span> <span class="dv">2</span>, y_from <span class="sc">+</span> pos_t <span class="sc">*</span> (y_to <span class="sc">-</span> y_from)),</span>
+<span id="cb57-43"><a href="#cb57-43" aria-hidden="true" tabindex="-1"></a>    <span class="at">x_lab =</span> <span class="fu">ifelse</span>(<span class="fu">is.na</span>(x_lab), x_anc, x_lab),</span>
+<span id="cb57-44"><a href="#cb57-44" aria-hidden="true" tabindex="-1"></a>    <span class="at">y_lab =</span> <span class="fu">ifelse</span>(<span class="fu">is.na</span>(y_lab), y_anc <span class="sc">+</span> <span class="fl">0.35</span>, y_lab),</span>
+<span id="cb57-45"><a href="#cb57-45" aria-hidden="true" tabindex="-1"></a>    <span class="at">p_clean =</span> <span class="fu">ifelse</span>(<span class="fu">is.na</span>(pvalue), <span class="dv">1</span>, pvalue),</span>
+<span id="cb57-46"><a href="#cb57-46" aria-hidden="true" tabindex="-1"></a>    <span class="at">stars =</span> <span class="fu">case_when</span>(</span>
+<span id="cb57-47"><a href="#cb57-47" aria-hidden="true" tabindex="-1"></a>      p_clean <span class="sc">&lt;</span> .<span class="dv">001</span> <span class="sc">~</span> <span class="st">&quot;***&quot;</span>,</span>
+<span id="cb57-48"><a href="#cb57-48" aria-hidden="true" tabindex="-1"></a>      p_clean <span class="sc">&lt;</span> .<span class="dv">01</span>  <span class="sc">~</span> <span class="st">&quot;**&quot;</span>,</span>
+<span id="cb57-49"><a href="#cb57-49" aria-hidden="true" tabindex="-1"></a>      p_clean <span class="sc">&lt;</span> .<span class="dv">05</span>  <span class="sc">~</span> <span class="st">&quot;*&quot;</span>,</span>
+<span id="cb57-50"><a href="#cb57-50" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span>           <span class="sc">~</span> <span class="st">&quot;&quot;</span></span>
+<span id="cb57-51"><a href="#cb57-51" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb57-52"><a href="#cb57-52" aria-hidden="true" tabindex="-1"></a>    <span class="at">label_txt =</span> <span class="fu">sprintf</span>(<span class="st">&quot;%.2f%s&quot;</span>, std.all, stars),</span>
+<span id="cb57-53"><a href="#cb57-53" aria-hidden="true" tabindex="-1"></a>    <span class="at">edge_col =</span> <span class="fu">ifelse</span>(std.all <span class="sc">&gt;=</span> <span class="dv">0</span>, <span class="st">&quot;#0072B2&quot;</span>, <span class="st">&quot;#D55E00&quot;</span>)</span>
+<span id="cb57-54"><a href="#cb57-54" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb57-55"><a href="#cb57-55" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb57-56"><a href="#cb57-56" aria-hidden="true" tabindex="-1"></a>p_sem <span class="ot">&lt;-</span> <span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb57-57"><a href="#cb57-57" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Structural paths</span></span>
+<span id="cb57-58"><a href="#cb57-58" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_segment</span>(</span>
+<span id="cb57-59"><a href="#cb57-59" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> <span class="fu">filter</span>(edges, op <span class="sc">==</span> <span class="st">&quot;~&quot;</span>),</span>
+<span id="cb57-60"><a href="#cb57-60" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
+<span id="cb57-61"><a href="#cb57-61" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> x_from, <span class="at">y =</span> y_from,</span>
+<span id="cb57-62"><a href="#cb57-62" aria-hidden="true" tabindex="-1"></a>      <span class="at">xend =</span> x_to, <span class="at">yend =</span> y_to,</span>
+<span id="cb57-63"><a href="#cb57-63" aria-hidden="true" tabindex="-1"></a>      <span class="at">colour =</span> edge_col,</span>
+<span id="cb57-64"><a href="#cb57-64" aria-hidden="true" tabindex="-1"></a>      <span class="at">linewidth =</span> <span class="fu">pmax</span>(<span class="fl">0.6</span>, <span class="fu">abs</span>(std.all) <span class="sc">*</span> <span class="fl">2.0</span>)</span>
+<span id="cb57-65"><a href="#cb57-65" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb57-66"><a href="#cb57-66" aria-hidden="true" tabindex="-1"></a>    <span class="at">arrow =</span> <span class="fu">arrow</span>(<span class="at">length =</span> <span class="fu">unit</span>(<span class="fl">0.22</span>, <span class="st">&quot;cm&quot;</span>), <span class="at">type =</span> <span class="st">&quot;closed&quot;</span>),</span>
+<span id="cb57-67"><a href="#cb57-67" aria-hidden="true" tabindex="-1"></a>    <span class="at">lineend =</span> <span class="st">&quot;round&quot;</span></span>
+<span id="cb57-68"><a href="#cb57-68" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb57-69"><a href="#cb57-69" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Latent covariance curve</span></span>
+<span id="cb57-70"><a href="#cb57-70" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_curve</span>(</span>
+<span id="cb57-71"><a href="#cb57-71" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> <span class="fu">filter</span>(edges, op <span class="sc">==</span> <span class="st">&quot;~~&quot;</span>, lhs <span class="sc">!=</span> rhs),</span>
+<span id="cb57-72"><a href="#cb57-72" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(<span class="at">x =</span> x_from, <span class="at">y =</span> y_from, <span class="at">xend =</span> x_to, <span class="at">yend =</span> y_to, <span class="at">colour =</span> edge_col),</span>
+<span id="cb57-73"><a href="#cb57-73" aria-hidden="true" tabindex="-1"></a>    <span class="at">curvature =</span> <span class="fl">0.25</span>, <span class="at">linetype =</span> <span class="st">&quot;dashed&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.85</span></span>
+<span id="cb57-74"><a href="#cb57-74" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb57-75"><a href="#cb57-75" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Thin leader ticks tying offset labels back to their arrow</span></span>
+<span id="cb57-76"><a href="#cb57-76" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_segment</span>(</span>
+<span id="cb57-77"><a href="#cb57-77" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> edges,</span>
+<span id="cb57-78"><a href="#cb57-78" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(<span class="at">x =</span> x_anc, <span class="at">y =</span> y_anc, <span class="at">xend =</span> x_lab, <span class="at">yend =</span> y_lab),</span>
+<span id="cb57-79"><a href="#cb57-79" aria-hidden="true" tabindex="-1"></a>    <span class="at">colour =</span> <span class="st">&quot;grey65&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.45</span>, <span class="at">linetype =</span> <span class="st">&quot;dotted&quot;</span></span>
+<span id="cb57-80"><a href="#cb57-80" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb57-81"><a href="#cb57-81" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Latent circles</span></span>
+<span id="cb57-82"><a href="#cb57-82" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(</span>
+<span id="cb57-83"><a href="#cb57-83" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> <span class="fu">filter</span>(nodes, shape <span class="sc">==</span> <span class="st">&quot;circle&quot;</span>),</span>
+<span id="cb57-84"><a href="#cb57-84" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(<span class="at">x =</span> x, <span class="at">y =</span> y, <span class="at">fill =</span> fill, <span class="at">colour =</span> border),</span>
+<span id="cb57-85"><a href="#cb57-85" aria-hidden="true" tabindex="-1"></a>    <span class="at">shape =</span> <span class="dv">21</span>, <span class="at">size =</span> <span class="dv">22</span>, <span class="at">stroke =</span> <span class="fl">1.2</span></span>
+<span id="cb57-86"><a href="#cb57-86" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb57-87"><a href="#cb57-87" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Manifest rectangles</span></span>
+<span id="cb57-88"><a href="#cb57-88" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_rect</span>(</span>
+<span id="cb57-89"><a href="#cb57-89" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> <span class="fu">filter</span>(nodes, shape <span class="sc">==</span> <span class="st">&quot;rect&quot;</span>),</span>
+<span id="cb57-90"><a href="#cb57-90" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
+<span id="cb57-91"><a href="#cb57-91" aria-hidden="true" tabindex="-1"></a>      <span class="at">xmin =</span> x <span class="sc">-</span> w <span class="sc">/</span> <span class="dv">2</span>, <span class="at">xmax =</span> x <span class="sc">+</span> w <span class="sc">/</span> <span class="dv">2</span>,</span>
+<span id="cb57-92"><a href="#cb57-92" aria-hidden="true" tabindex="-1"></a>      <span class="at">ymin =</span> y <span class="sc">-</span> h <span class="sc">/</span> <span class="dv">2</span>, <span class="at">ymax =</span> y <span class="sc">+</span> h <span class="sc">/</span> <span class="dv">2</span>,</span>
+<span id="cb57-93"><a href="#cb57-93" aria-hidden="true" tabindex="-1"></a>      <span class="at">fill =</span> fill, <span class="at">colour =</span> border</span>
+<span id="cb57-94"><a href="#cb57-94" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb57-95"><a href="#cb57-95" aria-hidden="true" tabindex="-1"></a>    <span class="at">linewidth =</span> <span class="fl">1.0</span></span>
+<span id="cb57-96"><a href="#cb57-96" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb57-97"><a href="#cb57-97" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Node text</span></span>
+<span id="cb57-98"><a href="#cb57-98" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_text</span>(</span>
+<span id="cb57-99"><a href="#cb57-99" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> nodes,</span>
+<span id="cb57-100"><a href="#cb57-100" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(<span class="at">x =</span> x, <span class="at">y =</span> y, <span class="at">label =</span> label),</span>
+<span id="cb57-101"><a href="#cb57-101" aria-hidden="true" tabindex="-1"></a>    <span class="at">size =</span> <span class="fl">2.8</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">lineheight =</span> <span class="fl">0.95</span>, <span class="at">colour =</span> <span class="st">&quot;#111111&quot;</span></span>
+<span id="cb57-102"><a href="#cb57-102" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb57-103"><a href="#cb57-103" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Coefficient pills</span></span>
+<span id="cb57-104"><a href="#cb57-104" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_label</span>(</span>
+<span id="cb57-105"><a href="#cb57-105" aria-hidden="true" tabindex="-1"></a>    <span class="at">data =</span> edges,</span>
+<span id="cb57-106"><a href="#cb57-106" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(<span class="at">x =</span> x_lab, <span class="at">y =</span> y_lab, <span class="at">label =</span> label_txt, <span class="at">colour =</span> edge_col),</span>
+<span id="cb57-107"><a href="#cb57-107" aria-hidden="true" tabindex="-1"></a>    <span class="at">size =</span> <span class="fl">2.7</span>, <span class="at">linewidth =</span> <span class="fl">0.25</span>, <span class="at">fill =</span> <span class="st">&quot;white&quot;</span>, <span class="at">label.padding =</span> <span class="fu">unit</span>(<span class="fl">0.15</span>, <span class="st">&quot;lines&quot;</span>)</span>
+<span id="cb57-108"><a href="#cb57-108" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb57-109"><a href="#cb57-109" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_fill_identity</span>() <span class="sc">+</span></span>
+<span id="cb57-110"><a href="#cb57-110" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_colour_identity</span>() <span class="sc">+</span></span>
+<span id="cb57-111"><a href="#cb57-111" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_linewidth_identity</span>() <span class="sc">+</span></span>
+<span id="cb57-112"><a href="#cb57-112" aria-hidden="true" tabindex="-1"></a>  <span class="fu">coord_fixed</span>(<span class="at">ratio =</span> <span class="dv">1</span>, <span class="at">xlim =</span> <span class="fu">c</span>(<span class="fl">0.0</span>, <span class="fl">16.0</span>), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="fl">0.5</span>, <span class="fl">11.5</span>)) <span class="sc">+</span></span>
+<span id="cb57-113"><a href="#cb57-113" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_void</span>()</span>
+<span id="cb57-114"><a href="#cb57-114" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb57-115"><a href="#cb57-115" aria-hidden="true" tabindex="-1"></a>p_sem</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -6407,7 +6791,11 @@ Variances:
 </section>
 <section id="useful-papers" class="level2">
 <h2 class="anchored" data-anchor-id="useful-papers">Useful papers</h2>
-<p>On missingness: <strong>Principled missing data methods for researchers</strong> <span class="citation" data-cites="dong2013principled">(<a href="#ref-dong2013principled" role="doc-biblioref">Dong and Peng 2013</a>)</span> <strong>Best practices for addressing missing data through multiple imputation</strong> <span class="citation" data-cites="woods2024best">(<a href="#ref-woods2024best" role="doc-biblioref">Woods et al. 2024</a>)</span></p>
+<p>On missingness:</p>
+<ul>
+<li><p><em>Principled missing data methods for researchers</em> <span class="citation" data-cites="dong2013principled">(<a href="#ref-dong2013principled" role="doc-biblioref">Dong and Peng 2013</a>)</span></p></li>
+<li><p><em>Best practices for addressing missing data through multiple imputation</em> <span class="citation" data-cites="woods2024best">(<a href="#ref-woods2024best" role="doc-biblioref">Woods et al. 2024</a>)</span></p></li>
+</ul>
 </section>
 <section id="references" class="level2">
 
